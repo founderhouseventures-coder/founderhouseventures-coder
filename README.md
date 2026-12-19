@@ -22,11 +22,11 @@ In preview: [**DeskPilot**](https://deskpilot-control-center.onrender.com), one 
 
 ### Five houses
 
-**Bharat & everyday life** · farmers, devotees, fitness, nights out
-**Work & careers** · job hunts, study plans, writing, goals
-**Tools for builders** · utilities for developers, data people and traders
-**Operations suite** · small tools that keep a small business honest
-**Commerce & field** · stock, returns, quotes and the work on the road
+- **Bharat & everyday life**: farmers, devotees, fitness, nights out
+- **Work & careers**: job hunts, study plans, writing, goals
+- **Tools for builders**: utilities for developers, data people and traders
+- **Operations suite**: small tools that keep a small business honest
+- **Commerce & field**: stock, returns, quotes and the work on the road
 
 ### House rules
 
