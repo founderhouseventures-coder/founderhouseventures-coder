@@ -1,34 +1,40 @@
-<h1 align="center">Founder House Ventures</h1>
-<p align="center"><b>A small venture studio building focused software for teams that run on spreadsheets and inboxes.</b></p>
-<p align="center">
-  <a href="https://solva-sandy.vercel.app">Portfolio — Solva</a> ·
-  <a href="https://github.com/founderhouseventures-coder/applypost">Open source — JobMail</a>
-</p>
+<a href="https://founderhouse-ruddy.vercel.app"><img src="assets/house.svg" alt="Founder House Ventures. A house where products get made." width="100%"></a>
+
+**49 products under one roof. 7 are open today.** The rest are built and waiting on the bench.
+
+[Visit the house](https://founderhouse-ruddy.vercel.app) &nbsp;|&nbsp; [Browse all ventures](https://founderhouse-ruddy.vercel.app/ventures) &nbsp;|&nbsp; [How we build](https://founderhouse-ruddy.vercel.app/studio)
 
 ---
 
-### What we build
+### Open today
 
-One studio, many narrow products. Each one starts from a recurring, painful job and ships the smallest tool that removes it.
-
-| Area | Problems we work on |
+| Product | What it does |
 |---|---|
-| **Developer reliability** | Webhook delivery and replay, streaming-audio diagnostics, multi-tenant API quotas, link and journey checks |
-| **Web quality** | Accessibility audits with reproducible evidence, catalog data-quality and duplicate detection |
-| **Operations** | Compliance document trails, vendor and contract reminders, returns, stock reorder points |
-| **People & learning** | Job search tracking, study planning, cohort programs, goal roadmaps |
-| **Impact** | Farmer market access, donor and grant workflows for small nonprofits |
+| [**Unnati**](https://unnati-farmer-platform.vercel.app) | Trust, credit and clear records for India's farmers. |
+| [**Cramwise**](https://cramwise.vercel.app) | One page. One next step. A calm revision workspace. |
+| [**Draftloom**](https://draftloom-eight.vercel.app) | Hinglish notes in, client-ready English out. |
+| [**DevBuddy**](https://devbuddy-gules.vercel.app) | A six-month study tracker for a full-stack job search. |
+| [**Signal Room**](https://echorelay.vercel.app) | Test the path from a browser mic to a WebSocket. |
+| [**FuturesForge**](https://futuresforge.vercel.app) | Futures order practice, testnet only. No real money. |
+| [**RateCart API**](https://ratecart-api.vercel.app) | A tenant-scoped catalogue with fair request quotas. |
 
-### How we work
+In preview: [**DeskPilot**](https://deskpilot-control-center.onrender.com), one dashboard for a laptop's scheduled tasks.
 
-- **Problem first.** Every product names its buyer, the recurring problem and the first successful outcome before code.
-- **Evidence over claims.** Each repo carries its own verification record: tests, builds and what is still open.
-- **Consent by default.** Opt-in signups only, no scraped contact lists, no surprise emails.
-- **Small and boring stacks.** Django, Go, Node/TypeScript, React, PostgreSQL.
+### Five houses
 
-### Open to
+**Bharat & everyday life** · farmers, devotees, fitness, nights out
+**Work & careers** · job hunts, study plans, writing, goals
+**Tools for builders** · utilities for developers, data people and traders
+**Operations suite** · small tools that keep a small business honest
+**Commerce & field** · stock, returns, quotes and the work on the road
 
-Early users, design partners and builders who want to talk about any of the problems above.
-Start with the [Solva directory](https://solva-sandy.vercel.app) and pick a product.
+### House rules
 
-<sub>Founded by <a href="https://github.com/YashRaJShaRMaCODE">Yash Raj Sharma</a>.</sub>
+1. **Name the person first.** Every product starts from one person and one job they repeat.
+2. **Ship the smallest tool that ends the job.** Then stop.
+3. **Show, don't claim.** Every repo keeps its own record of what was tested and what is still open.
+4. **Nothing sent without you.** Drafts stay drafts. Data stays yours.
+
+---
+
+<sub>Founded and run by <a href="https://github.com/YashRaJShaRMaCODE">Yash Raj Sharma</a>. Got a problem worth a product? Open an issue on <a href="https://github.com/founderhouseventures-coder/founderhouse">the house repo</a>.</sub>
