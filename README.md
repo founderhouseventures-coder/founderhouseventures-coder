@@ -1,8 +1,8 @@
-<a href="https://founderhouse-ruddy.vercel.app"><img src="assets/house.svg" alt="Founder House Ventures. A house where products get made." width="100%"></a>
+<a href="https://founderhouseventures.vercel.app"><img src="assets/house.svg" alt="Founder House Ventures. A house where products get made." width="100%"></a>
 
 **49 products under one roof. 7 are open today.** The rest are built and waiting on the bench.
 
-[Visit the house](https://founderhouse-ruddy.vercel.app) &nbsp;|&nbsp; [Browse all ventures](https://founderhouse-ruddy.vercel.app/ventures) &nbsp;|&nbsp; [How we build](https://founderhouse-ruddy.vercel.app/studio)
+[Visit the house](https://founderhouseventures.vercel.app) &nbsp;|&nbsp; [Browse all ventures](https://founderhouseventures.vercel.app/ventures) &nbsp;|&nbsp; [How we build](https://founderhouseventures.vercel.app/studio)
 
 ---
 
